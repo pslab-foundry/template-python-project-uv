@@ -1,3 +1,29 @@
+## [1.1.0](https://github.com/pslab-foundry/template-python-project-uv/compare/1.0.3...1.1.0) (2026-12-26)
+
+### Features
+
+* generate CI/CD with gha-gen, and let projects choose PyPI or TestPyPI ([#18](https://github.com/pslab-foundry/template-python-project-uv/issues/18)) ([bd89405](https://github.com/pslab-foundry/template-python-project-uv/commit/bd89405c359f70dd5fedf6f61111e429f7b35a7e))
+
+### Dependency updates
+
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.158 ([#5](https://github.com/pslab-foundry/template-python-project-uv/issues/5)) ([9ae733f](https://github.com/pslab-foundry/template-python-project-uv/commit/9ae733f180329e55c7041b63149fd4467be26c33))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.159 ([#6](https://github.com/pslab-foundry/template-python-project-uv/issues/6)) ([b3f9e07](https://github.com/pslab-foundry/template-python-project-uv/commit/b3f9e0784f5e06deb06781d50a7cd74199c208b3))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#7](https://github.com/pslab-foundry/template-python-project-uv/issues/7)) ([5537201](https://github.com/pslab-foundry/template-python-project-uv/commit/5537201fd678c351fba630691e06825b5b434347))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#9](https://github.com/pslab-foundry/template-python-project-uv/issues/9)) ([0b62eff](https://github.com/pslab-foundry/template-python-project-uv/commit/0b62eff836182c9afd93199343ef70349dc3099f))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([#13](https://github.com/pslab-foundry/template-python-project-uv/issues/13)) ([91f258d](https://github.com/pslab-foundry/template-python-project-uv/commit/91f258d0fa1ec7622b0d3b7345960683f236fc9e))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.163 ([#14](https://github.com/pslab-foundry/template-python-project-uv/issues/14)) ([069bfc8](https://github.com/pslab-foundry/template-python-project-uv/commit/069bfc8ff0f771e085cc37cb92f7a91907803af1))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([#15](https://github.com/pslab-foundry/template-python-project-uv/issues/15)) ([3b7d67d](https://github.com/pslab-foundry/template-python-project-uv/commit/3b7d67df3532ed858924ee119f0284454de1dd64))
+* **deps:** update dependency uv_build to >=0.14.0,<0.15.0 ([#16](https://github.com/pslab-foundry/template-python-project-uv/issues/16)) ([fcc18d0](https://github.com/pslab-foundry/template-python-project-uv/commit/fcc18d01a2de46a0115b5a6cb3ec1b1a51ef78d3))
+* **deps:** update node.js to 26.14 ([#11](https://github.com/pslab-foundry/template-python-project-uv/issues/11)) ([1399d5f](https://github.com/pslab-foundry/template-python-project-uv/commit/1399d5f5d189051334f4bda2716d7573f96dbc74))
+* **deps:** update node.js to 26.15 ([#12](https://github.com/pslab-foundry/template-python-project-uv/issues/12)) ([9e42eb1](https://github.com/pslab-foundry/template-python-project-uv/commit/9e42eb195bf4760862918f4032232347518eb130))
+* **deps:** update node.js to v26 ([#4](https://github.com/pslab-foundry/template-python-project-uv/issues/4)) ([1ae459e](https://github.com/pslab-foundry/template-python-project-uv/commit/1ae459e13b13bfa66c43b1dbeb7eab433a87f37a))
+
+### Build and continuous integration
+
+* **deps:** update astral-sh/setup-uv action to v10.3.3 ([#3](https://github.com/pslab-foundry/template-python-project-uv/issues/3)) ([649de95](https://github.com/pslab-foundry/template-python-project-uv/commit/649de95d667bb6edb925a5095129cdd5cb312450))
+* **deps:** update astral-sh/setup-uv action to v10.4.0 ([#8](https://github.com/pslab-foundry/template-python-project-uv/issues/8)) ([a36db66](https://github.com/pslab-foundry/template-python-project-uv/commit/a36db66d928d4f0fb5da372a2e387a0240b25752))
+* **deps:** update astral-sh/setup-uv action to v10.4.2 ([#10](https://github.com/pslab-foundry/template-python-project-uv/issues/10)) ([461b1fe](https://github.com/pslab-foundry/template-python-project-uv/commit/461b1fe69319e3143076ac2e7e9464f1b3d5359d))
+
 ## [1.0.3](https://github.com/gciatto/template-python-project-uv/compare/1.0.2...1.0.3) (2026-10-20)
 
 ### Bug Fixes
