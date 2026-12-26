@@ -67,6 +67,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.10
+          UV_PYTHON: "3.10"
       - name: Static checks
         id: task_0_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_0_0.outcome == 'success' }}
@@ -74,6 +75,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.10
+          UV_PYTHON: "3.10"
       - name: Report
         if: "!cancelled()"
         run: bash .github/scripts/gha-gen/report-task.sh
@@ -122,6 +124,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.10
+          UV_PYTHON: "3.10"
       - name: 3.10 › Test
         id: task_0_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_0_0.outcome == 'success' }}
@@ -129,6 +132,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.10
+          UV_PYTHON: "3.10"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.10.xml
       - name: 3.10 › Report
         if: "!cancelled()"
@@ -145,6 +149,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.11
+          UV_PYTHON: "3.11"
       - name: 3.11 › Test
         id: task_1_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_1_0.outcome == 'success' }}
@@ -152,6 +157,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.11
+          UV_PYTHON: "3.11"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.11.xml
       - name: 3.11 › Report
         if: "!cancelled()"
@@ -168,6 +174,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.12
+          UV_PYTHON: "3.12"
       - name: 3.12 › Test
         id: task_2_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_2_0.outcome == 'success' }}
@@ -175,6 +182,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.12
+          UV_PYTHON: "3.12"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.12.xml
       - name: 3.12 › Report
         if: "!cancelled()"
@@ -191,6 +199,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.13
+          UV_PYTHON: "3.13"
       - name: 3.13 › Test
         id: task_3_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_3_0.outcome == 'success' }}
@@ -198,6 +207,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.13
+          UV_PYTHON: "3.13"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.13.xml
       - name: 3.13 › Report
         if: "!cancelled()"
@@ -214,6 +224,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.14
+          UV_PYTHON: "3.14"
       - name: 3.14 › Test
         id: task_4_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_4_0.outcome == 'success' }}
@@ -221,6 +232,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.14
+          UV_PYTHON: "3.14"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.14.xml
       - name: 3.14 › Report
         if: "!cancelled()"
@@ -237,6 +249,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.15
+          UV_PYTHON: "3.15"
       - name: 3.15 › Test
         id: task_5_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_5_0.outcome == 'success' }}
@@ -244,6 +257,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.15
+          UV_PYTHON: "3.15"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.15.xml
       - name: 3.15 › Report
         if: "!cancelled()"
@@ -294,6 +308,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.10
+          UV_PYTHON: "3.10"
       - name: 3.10 (coverage) › Coverage
         id: task_0_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_0_0.outcome == 'success' }}
@@ -301,6 +316,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.10
+          UV_PYTHON: "3.10"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.10.xml
       - name: 3.10 (coverage) › Coverage report
         id: task_0_2
@@ -309,6 +325,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.10
+          UV_PYTHON: "3.10"
       - name: 3.10 (coverage) › Coverage HTML
         id: task_0_3
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_0_0.outcome == 'success' && steps.task_0_1.outcome == 'success' && steps.task_0_2.outcome == 'success' }}
@@ -316,6 +333,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.10
+          UV_PYTHON: "3.10"
       - name: 3.10 (coverage) › Upload project_coverage
         id: task_0_4
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' }}
@@ -340,6 +358,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.11
+          UV_PYTHON: "3.11"
       - name: 3.11 › Test
         id: task_1_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_1_0.outcome == 'success' }}
@@ -347,6 +366,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.11
+          UV_PYTHON: "3.11"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.11.xml
       - name: 3.11 › Report
         if: "!cancelled()"
@@ -363,6 +383,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.12
+          UV_PYTHON: "3.12"
       - name: 3.12 › Test
         id: task_2_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_2_0.outcome == 'success' }}
@@ -370,6 +391,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.12
+          UV_PYTHON: "3.12"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.12.xml
       - name: 3.12 › Report
         if: "!cancelled()"
@@ -386,6 +408,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.13
+          UV_PYTHON: "3.13"
       - name: 3.13 › Test
         id: task_3_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_3_0.outcome == 'success' }}
@@ -393,6 +416,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.13
+          UV_PYTHON: "3.13"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.13.xml
       - name: 3.13 › Report
         if: "!cancelled()"
@@ -409,6 +433,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.14
+          UV_PYTHON: "3.14"
       - name: 3.14 › Test
         id: task_4_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_4_0.outcome == 'success' }}
@@ -416,6 +441,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.14
+          UV_PYTHON: "3.14"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.14.xml
       - name: 3.14 › Report
         if: "!cancelled()"
@@ -432,6 +458,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.15
+          UV_PYTHON: "3.15"
       - name: 3.15 › Test
         id: task_5_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_5_0.outcome == 'success' }}
@@ -439,6 +466,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.15
+          UV_PYTHON: "3.15"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.15.xml
       - name: 3.15 › Report
         if: "!cancelled()"
@@ -489,6 +517,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.10
+          UV_PYTHON: "3.10"
       - name: 3.10 › Test
         id: task_0_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_0_0.outcome == 'success' }}
@@ -496,6 +525,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.10
+          UV_PYTHON: "3.10"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.10.xml
       - name: 3.10 › Report
         if: "!cancelled()"
@@ -512,6 +542,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.11
+          UV_PYTHON: "3.11"
       - name: 3.11 › Test
         id: task_1_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_1_0.outcome == 'success' }}
@@ -519,6 +550,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.11
+          UV_PYTHON: "3.11"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.11.xml
       - name: 3.11 › Report
         if: "!cancelled()"
@@ -535,6 +567,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.12
+          UV_PYTHON: "3.12"
       - name: 3.12 › Test
         id: task_2_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_2_0.outcome == 'success' }}
@@ -542,6 +575,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.12
+          UV_PYTHON: "3.12"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.12.xml
       - name: 3.12 › Report
         if: "!cancelled()"
@@ -558,6 +592,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.13
+          UV_PYTHON: "3.13"
       - name: 3.13 › Test
         id: task_3_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_3_0.outcome == 'success' }}
@@ -565,6 +600,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.13
+          UV_PYTHON: "3.13"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.13.xml
       - name: 3.13 › Report
         if: "!cancelled()"
@@ -581,6 +617,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.14
+          UV_PYTHON: "3.14"
       - name: 3.14 › Test
         id: task_4_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_4_0.outcome == 'success' }}
@@ -588,6 +625,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.14
+          UV_PYTHON: "3.14"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.14.xml
       - name: 3.14 › Report
         if: "!cancelled()"
@@ -604,6 +642,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.15
+          UV_PYTHON: "3.15"
       - name: 3.15 › Test
         id: task_5_1
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' && steps.setup_0.outcome == 'success' && steps.task_5_0.outcome == 'success' }}
@@ -611,6 +650,7 @@ jobs:
         shell: bash
         env:
           UV_PROJECT_ENVIRONMENT: .venv-ci-3.15
+          UV_PYTHON: "3.15"
           PYTEST_ADDOPTS: --junitxml=.gha-gen-junit/3.15.xml
       - name: 3.15 › Report
         if: "!cancelled()"
@@ -700,7 +740,7 @@ jobs:
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           package-manager-cache: false # no npm cache: restored already, or credentials are at hand
-          node-version: "26.15"
+          node-version-file: package.json
       - name: Run semantic-release
         run: npm ci && npx --no-install semantic-release
         shell: bash
